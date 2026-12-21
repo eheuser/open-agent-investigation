@@ -40,7 +40,7 @@ pgvector==0.2.*
 numpy==2.4.*
 
 # Report Generation
-markdown==3.10.*
+markdown==3.11.*
 weasyprint==68.*
 pydyf==0.11.*  # Pin pydyf for WeasyPrint compatibility
 
