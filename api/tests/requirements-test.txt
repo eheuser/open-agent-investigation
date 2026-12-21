@@ -14,7 +14,7 @@ factory-boy==3.3.*
 Faker==40.5.*
 
 # Mocking
-responses==0.25.*
+responses==0.26.*
 
 # Code quality
 ruff==0.15.*
